@@ -1,0 +1,43 @@
+root {
+    --sidebar-width: 250px;
+    --active-menu: linear-gradient ;
+}
+body {
+    font-family: Arial, tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+#wrapper {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+}
+
+#sidebar {
+    width: var(--sidebar-width);
+    min-width: var(--sidebar-width);
+    transition: margin-left var(--transition-speed) ease;
+    z-index: 1050;
+}
+
+#sidebar-nav .nav-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 1.25rem;
+    border-radius: 0.25rem;
+    margin: 0.25rem 0;
+    font-weight: 400;
+    ;
+}
+
+.sidebar-nav .nav-link.active{
+    background-color: var(--active-menu);
+    color: #fff;
+}
+
+.nav-bar .nav-link:hover {
+    background-color: black
+    color: #ffff;
+}

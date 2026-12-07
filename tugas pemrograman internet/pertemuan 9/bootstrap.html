@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>biodata</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+     integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+</head>
+<body>
+    <form action="proses.html" method="post">
+        <label for="">Nama</label><input class="form control" type="text" name="nama" id=""><br>
+        <label for="">Tempat Lahir</label><input class="form control" type="text" name="tmpt_lahir" id=""<br>
+        <label for="">Tanggal Lahir</label><input class="form control" type="date" name="tgl_lahir" id=""<br>
+
+        <p>hobi (bisa lebih dari 1 pilihan)</p>
+        <label for="">badminton</label><input class="form-check-input" name="hobi[]" id="" value="badminton" type="checkbox">
+        <label for="">membaca</label><input class="form-check-input" name="hobi[]" id="" value="membaca" type="checkbox">
+        <label for="">memasak</label><input class="form-check-input" name="hobi[]" id="" value="memasak" type="checkbox">
+        <label for="">menari</label><input class="form-check-input" name="hobi[]" id="" value="menari" type="checkbox">
+        <br>
+        
+        <p>Jenis Kelamin</p>
+        <label for="">laki-laki</label><input class="form-check-label" type="radio" name="jk" id="" value="L">
+        <label for="">perempuan</label><input class="form-check-label" type="radio" name="jk" id="" value="P">
+        <input type="submit" value="simpan">
+        <br>
+    </form>
+    <div class="row">
+  <div class="col">
+    <input type="text" class="form-control" placeholder="First name" aria-label="First name">
+  </div>
+  <div class="col">
+    <input type="text" class="form-control" placeholder="Last name" aria-label="Last name">
+  </div>
+</div>
+</body>
+
+</html>

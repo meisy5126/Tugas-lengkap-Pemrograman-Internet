@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabel</title>
+    <style>
+        td,
+        th {
+            border-bottom : 1px solid black;
+            padding : 10px;
+        }
+        th {
+            background-color : green;
+            color : white;
+            border : 1px solid rgb(45, 255, 45);
+        }
+        table {
+            border-collapse : collapse;
+            font-family : arial, sans-serif;
+            width : 100%;
+        }
+
+        tbody>tr {
+            cursor: pointer;
+        }
+
+        tbody>tr:hover {
+            background-color: #f2f2f2;
+            color: rgb(244, 236, 9);
+        }
+
+        tfont td {
+            text-align: center;
+        }
+
+        tr:nth-child(odd) {
+            background-color: #41f24f;
+        }
+        .tbl-responsive {
+            overflow-x: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <div> class="tbl-responsive">
+        <table>
+        </table>
+    </div>
+    <table>
+    <caption>Data Mahasiswa</caption>
+    <thead>
+        <tr>
+          <th rowspan="2">No</th>
+          <th rowspan="2">NIM</th>
+          <th colspan="3">Mahasiswa</th>
+        <tr>
+            <th>Nama</th>
+            <th>Prodi</th>
+            <th>Alamat</th>
+        </tr>
+    </thead>
+
+<tbody>
+    <tr>
+        <td>1</td>
+        <td>2402011018</td>
+        <td>Meisy Hendriatika</td>
+        <td>Teknik Informatika</td>
+        <td>Tebo</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>2402011034</td>
+        <td>Via Hairunisa</td>
+        <td>Teknik Informatika</td>
+        <td>Merangin</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>261016154211006</td>
+        <td>Muhammad Hairuddin</td>
+        <td>Teknik Informatika</td>
+        <td>Tebo</td>
+    </tr>
+   
+    </tbody>
+<tfoot>
+    <tr>
+        <td colspan="4"> jumlah </td>
+        <td>3</td>
+    </tr>
+    </tfoot>
+</table>
+</body>
+
+</html>
